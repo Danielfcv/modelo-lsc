@@ -1,0 +1,5 @@
+0 Problema
+1 Participar
+2 Difícil
+3 No entender
+4 Neutro
